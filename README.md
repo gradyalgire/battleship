@@ -1,1 +1,1 @@
-# battleship
+# Battleship Game in C++
